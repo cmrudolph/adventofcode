@@ -74,10 +74,10 @@ public class Tests2024
         public void _1_Actual() => Actual(4135, AOC2024_05.Solve1, "05");
 
         [Test, Property("Speed", "Fast")]
-        public void _2_Sample() => Sample(9, AOC2024_05.Solve2, "05");
+        public void _2_Sample() => Sample(123, AOC2024_05.Solve2, "05");
 
         [Test, Property("Speed", "Fast")]
-        public void _2_Actual() => Actual(1875, AOC2024_05.Solve2, "05");
+        public void _2_Actual() => Actual(5285, AOC2024_05.Solve2, "05");
     }
 
     private static void Actual<T>(T expected, Func<string[], T> solver, string day)
