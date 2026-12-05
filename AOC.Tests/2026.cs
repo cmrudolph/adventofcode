@@ -1,4 +1,5 @@
 ﻿using AOC.CSharp;
+using FluentAssertions;
 using NUnit.Framework;
 
 namespace AOC.Tests.AOC2026;
@@ -20,21 +21,35 @@ public class Tests2026
         public void _2_Actual() => Actual(13971330, AOC2026_01.Solve2, "01");
     }
 
-    // public class Day02
-    // {
-    //     [Test, Property("Speed", "Fast")]
-    //     public void _1_Sample() => Sample(1227775554L, AOC2026_02.Solve1, "02");
-    //
-    //     [Test, Property("Speed", "Fast")]
-    //     public void _1_Actual() => Actual(17077011375L, AOC2026_02.Solve1, "02");
-    //
-    //     [Test, Property("Speed", "Fast")]
-    //     public void _2_Sample() => Sample(4174379265L, AOC2026_02.Solve2, "02");
-    //
-    //     [Test, Property("Speed", "Slow")]
-    //     public void _2_Actual() => Actual(36037497037L, AOC2026_02.Solve2, "02");
-    // }
-    //
+    public class Day02
+    {
+        [TestCase("roygbv", 11)]
+        [TestCase("vbgyor", 30)]
+        [TestCase("vvvvvv", 35)]
+        [Property("Speed", "Fast")]
+        public void _1_Sample(string line, int expected)
+        {
+            long result = AOC2026_02.Solve1([line]);
+            result.Should().Be(expected);
+        }
+
+        [Test, Property("Speed", "Fast")]
+        public void _1_Actual() => Actual(3315L, AOC2026_02.Solve1, "02");
+
+        [TestCase("vrvbvg", 33)]
+        [TestCase("groovyyoyo", 55)]
+        [TestCase("roygbvroygbvroygbv", 103)]
+        [Property("Speed", "Fast")]
+        public void _2_Sample(string line, int expected)
+        {
+            long result = AOC2026_02.Solve2([line]);
+            result.Should().Be(expected);
+        }
+
+        [Test, Property("Speed", "Fast")]
+        public void _2_Actual() => Actual(5407L, AOC2026_02.Solve2, "02");
+    }
+
     // public class Day03
     // {
     //     [Test, Property("Speed", "Fast")]
