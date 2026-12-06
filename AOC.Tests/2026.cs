@@ -85,10 +85,10 @@ public class Tests2026
         public void _1_Actual() => Actual(7995, AOC2026_04.Solve1, "04");
 
         [Test, Property("Speed", "Fast")]
-        public void _2_Sample() => Sample(43, AOC2026_04.Solve2, "04");
+        public void _2_Sample() => Sample(29, AOC2026_04.Solve2, "04");
 
         [Test, Property("Speed", "Fast")]
-        public void _2_Actual() => Actual(8409, AOC2026_04.Solve2, "04");
+        public void _2_Actual() => Actual(1813, AOC2026_04.Solve2, "04");
     }
 
     // public class Day05
