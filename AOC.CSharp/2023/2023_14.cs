@@ -67,23 +67,6 @@ public static class AOC2023_14
         return sum;
     }
 
-    private static void Print(char[,] grid)
-    {
-        int height = grid.GetLength(0);
-        int width = grid.GetLength(1);
-
-        long sum = 0;
-        for (int y = 0; y < height; y++)
-        {
-            for (int x = 0; x < width; x++)
-            {
-                Console.Write(grid[y, x]);
-            }
-
-            Console.WriteLine();
-        }
-    }
-
     private static bool Move(char[,] grid, Direction dir)
     {
         bool moved = false;

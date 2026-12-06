@@ -34,7 +34,6 @@ public static class AOC2025_02
     {
         HashSet<long> allDistinct = new();
 
-        long sum = 0;
         string[] ranges = lines[0].Split(",", StringSplitOptions.RemoveEmptyEntries);
 
         foreach (string range in ranges)

@@ -116,6 +116,7 @@ public static class AOC2023_10
                 'F' => Directions.Down | Directions.Right,
                 'S' => Directions.Up | Directions.Right | Directions.Down | Directions.Left,
                 '.' => Directions.None,
+                _ => throw new Exception(),
             };
 
         private bool IsConnected(XY xy, Directions requiredDir)

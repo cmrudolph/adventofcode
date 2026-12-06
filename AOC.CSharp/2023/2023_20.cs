@@ -138,8 +138,6 @@ public static class AOC2023_20
                 }
             }
         }
-
-        return 888;
     }
 
     public class Module

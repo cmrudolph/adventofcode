@@ -65,22 +65,32 @@ public class Tests2026
         public void _2_Actual() => Actual(1242L, AOC2026_03.Solve2, "03");
     }
 
-    //
-    // public class Day04
-    // {
-    //     [Test, Property("Speed", "Fast")]
-    //     public void _1_Sample() => Sample(13, AOC2026_04.Solve1, "04");
-    //
-    //     [Test, Property("Speed", "Fast")]
-    //     public void _1_Actual() => Actual(1464, AOC2026_04.Solve1, "04");
-    //
-    //     [Test, Property("Speed", "Fast")]
-    //     public void _2_Sample() => Sample(43, AOC2026_04.Solve2, "04");
-    //
-    //     [Test, Property("Speed", "Fast")]
-    //     public void _2_Actual() => Actual(8409, AOC2026_04.Solve2, "04");
-    // }
-    //
+    public class Day04
+    {
+        [TestCase("rb", 2)]
+        [TestCase("rgbrgbrgbr", 3)]
+        [TestCase("?rv", 2)]
+        [TestCase("o??v???y", 5)]
+        [TestCase("??bg?v??", 4)]
+        [TestCase("??b?????", 1)]
+        [TestCase("???", 1)]
+        [Property("Speed", "Fast")]
+        public void _1_Sample(string line, int expected)
+        {
+            long result = AOC2026_04.Solve1([line]);
+            result.Should().Be(expected);
+        }
+
+        [Test, Property("Speed", "Fast")]
+        public void _1_Actual() => Actual(7995, AOC2026_04.Solve1, "04");
+
+        [Test, Property("Speed", "Fast")]
+        public void _2_Sample() => Sample(43, AOC2026_04.Solve2, "04");
+
+        [Test, Property("Speed", "Fast")]
+        public void _2_Actual() => Actual(8409, AOC2026_04.Solve2, "04");
+    }
+
     // public class Day05
     // {
     //     [Test, Property("Speed", "Fast")]

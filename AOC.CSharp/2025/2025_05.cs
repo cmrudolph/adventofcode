@@ -43,7 +43,6 @@ public static class AOC2025_05
 
     public static long Solve2(string[] lines)
     {
-        bool part2 = false;
         List<Range> ranges = new();
         List<Range> finalRanges = new();
         long count = 0;

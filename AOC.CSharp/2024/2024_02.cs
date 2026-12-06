@@ -46,7 +46,6 @@ public static class AOC2024_02
     private static bool IsSafe(List<long> levels)
     {
         bool increasing = false;
-        int issues = 0;
 
         for (int i = 1; i < levels.Count; i++)
         {

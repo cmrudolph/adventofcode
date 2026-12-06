@@ -28,6 +28,7 @@ public static class AOC2023_18
                 1 => "D",
                 2 => "L",
                 3 => "U",
+                _ => null,
             };
 
             long amount = Convert.ToInt64(hexAmt, 16);

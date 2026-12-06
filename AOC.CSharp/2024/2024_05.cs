@@ -132,7 +132,6 @@ public static class AOC2024_05
         bool firstHalf = true;
         Dictionary<int, HashSet<int>> deps = new();
         List<string> secondHalf = new();
-        int sum = 0;
 
         foreach (string line in lines)
         {

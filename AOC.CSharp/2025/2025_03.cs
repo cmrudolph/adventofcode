@@ -5,7 +5,7 @@ public static class AOC2025_03
     public static long Solve1(string[] lines)
     {
         int total = 0;
-        
+
         foreach (string line in lines)
         {
             int best = 0;
@@ -23,7 +23,7 @@ public static class AOC2025_03
 
             total += best;
         }
-        
+
         return total;
     }
 
@@ -33,17 +33,15 @@ public static class AOC2025_03
 
         foreach (string line in lines)
         {
-            long best = 0;
-
             List<int> digits = new();
-            
+
             for (int i = 0; i < line.Length; i++)
             {
                 int remaining = line.Length - i - 1;
                 int startPos = Math.Max(12 - remaining - 1, 0);
                 int newVal = int.Parse(line[i].ToString());
 
-//                Console.WriteLine("I:{0}; R:{1}; SP:{2}; NV:{3}: DG:{4}", i, remaining, startPos, newVal, string.Join("", digits));
+                //                Console.WriteLine("I:{0}; R:{1}; SP:{2}; NV:{3}: DG:{4}", i, remaining, startPos, newVal, string.Join("", digits));
 
                 bool handled = false;
                 for (int j = startPos; j < digits.Count; j++)
@@ -51,11 +49,11 @@ public static class AOC2025_03
                     if (digits[j] < newVal)
                     {
                         digits[j] = newVal;
-                        for (int k = digits.Count -1; k > j; k--)
+                        for (int k = digits.Count - 1; k > j; k--)
                         {
                             digits.RemoveAt(k);
                         }
-                        
+
                         handled = true;
                         break;
                     }
@@ -71,7 +69,7 @@ public static class AOC2025_03
             Console.WriteLine(combined);
             total += long.Parse(combined);
         }
-        
+
         return total;
     }
 }

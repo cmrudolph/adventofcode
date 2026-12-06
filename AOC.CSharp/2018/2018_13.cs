@@ -63,6 +63,7 @@ public static class AOC2018_13
                         Right => Up,
                         Down => Left,
                         Left => Down,
+                        _ => throw new Exception(),
                     };
                 }
                 else if (track == '\\')
@@ -73,6 +74,7 @@ public static class AOC2018_13
                         Left => Up,
                         Down => Right,
                         Right => Down,
+                        _ => throw new Exception(),
                     };
                 }
 
@@ -81,7 +83,8 @@ public static class AOC2018_13
                     Up => (x, y - 1),
                     Right => (x + 1, y),
                     Down => (x, y + 1),
-                    Left => (x - 1, y)
+                    Left => (x - 1, y),
+                    _ => throw new Exception(),
                 };
 
                 newCart.Direction = newDir.Value;
@@ -143,13 +146,12 @@ public static class AOC2018_13
 
                 if (dir2.HasValue)
                 {
-                    Cart cart =
-                        new()
-                        {
-                            Direction = dir2.Value,
-                            X = x,
-                            Y = y,
-                        };
+                    Cart cart = new()
+                    {
+                        Direction = dir2.Value,
+                        X = x,
+                        Y = y,
+                    };
                     carts.Add(x, y, cart);
                 }
                 grid[x, y] = track;
@@ -166,6 +168,7 @@ public static class AOC2018_13
             IntersectionDirection.Left => -1,
             IntersectionDirection.Straight => 0,
             IntersectionDirection.Right => 1,
+            _ => throw new Exception(),
         };
 
         int newDir = (dir + adjustment) % 4;

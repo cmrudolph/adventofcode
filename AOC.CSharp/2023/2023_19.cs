@@ -233,7 +233,6 @@ public static class AOC2023_19
 
             Workflow wf = _wfLookup[dest];
 
-            long sum = 0;
             Range newRange = range;
             Range availableRange = range;
             foreach (Rule r in wf.Rules)
