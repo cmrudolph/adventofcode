@@ -91,21 +91,21 @@ public class Tests2026
         public void _2_Actual() => Actual(1813, AOC2026_04.Solve2, "04");
     }
 
-    // public class Day05
-    // {
-    //     [Test, Property("Speed", "Fast")]
-    //     public void _1_Sample() => Sample(3, AOC2026_05.Solve1, "05");
-    //
-    //     [Test, Property("Speed", "Fast")]
-    //     public void _1_Actual() => Actual(720, AOC2026_05.Solve1, "05");
-    //
-    //     [Test, Property("Speed", "Fast")]
-    //     public void _2_Sample() => Sample(14, AOC2026_05.Solve2, "05");
-    //
-    //     [Test, Property("Speed", "Fast")]
-    //     public void _2_Actual() => Actual(357608232770687L, AOC2026_05.Solve2, "05");
-    // }
-    //
+    public class Day05
+    {
+        [Test, Property("Speed", "Fast")]
+        public void _1_Sample() => Sample(4168, AOC2026_05.Solve1, "05");
+
+        [Test, Property("Speed", "Fast")]
+        public void _1_Actual() => Actual(21665, AOC2026_05.Solve1, "05");
+
+        [Test, Property("Speed", "Fast")]
+        public void _2_Sample() => Sample(14, AOC2026_05.Solve2, "05");
+
+        [Test, Property("Speed", "Fast")]
+        public void _2_Actual() => Actual(357608232770687L, AOC2026_05.Solve2, "05");
+    }
+
     // public class Day06
     // {
     //     [Test, Property("Speed", "Fast")]
